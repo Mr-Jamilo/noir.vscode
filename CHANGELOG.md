@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1] - 2026-12-18
+
+### Changed
+
+- Fixed the Marketplace version assertion in the test suite.
+- Removed development and publishing sections from the README.
+
 ## [1.0.0] - 2026-12-15
 
 ### Added

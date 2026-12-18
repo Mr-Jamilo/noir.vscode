@@ -17,7 +17,7 @@ A dark, AMOLED-black Visual Studio Code port of the [noir.nvim](https://github.c
 Install **noir.vscode** from the Visual Studio Marketplace (extension ID `MrJamilo.noir-vscode`), or install the packaged VSIX:
 
 ```sh
-code --install-extension noir-vscode-1.0.0.vsix
+code --install-extension noir-vscode-1.0.1.vsix
 ```
 
 Then choose **Noir** from **Preferences: Color Theme** (`Ctrl+K Ctrl+T` / `Cmd+K Cmd+T`).
