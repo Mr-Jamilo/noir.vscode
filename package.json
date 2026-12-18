@@ -2,7 +2,7 @@
   "name": "noir-vscode",
   "displayName": "noir.vscode",
   "description": "A dark, AMOLED-black port of the noir.nvim colourscheme for Visual Studio Code, with neon cyan, pink, violet and yellow accents.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "MrJamilo",
   "license": "MIT",
   "engines": {
