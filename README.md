@@ -59,4 +59,4 @@ Required setup:
 
 ## Credits
 
-Ported from [noir.nvim](https://github.com/Mr-Jamilo/noir.nvim) by jamtop, which is built on base46's "flouromachine" palette. Licensed under the MIT License; see [LICENSE](LICENSE).
+Ported from [noir.nvim](https://github.com/Mr-Jamilo/noir.nvim), which is built on base46's "flouromachine" palette. Licensed under the MIT License; see [LICENSE](LICENSE).
