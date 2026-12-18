@@ -14,7 +14,7 @@ A dark, AMOLED-black Visual Studio Code port of the [noir.nvim](https://github.c
 
 ## Install
 
-Install **noir.vscode** from the Visual Studio Marketplace (extension ID `Mr-Jamilo.noir-vscode`), or install the packaged VSIX:
+Install **noir.vscode** from the Visual Studio Marketplace (extension ID `MrJamilo.noir-vscode`), or install the packaged VSIX:
 
 ```sh
 code --install-extension noir-vscode-1.0.0.vsix
@@ -47,10 +47,10 @@ Publishing uses VS Code Marketplace **Trusted Publishing** through GitHub Action
 
 Required setup:
 
-1. The Marketplace publisher must be `Mr-Jamilo`.
+1. The Marketplace publisher must be `MrJamilo`.
 2. The repository must be `Mr-Jamilo/noir.vscode`.
 3. Add a Marketplace Trusted Publishing policy with:
-   - Owner: `Mr-Jamilo`
+   - Owner (GitHub account): `Mr-Jamilo`
    - Repository: `noir.vscode`
    - Workflow: `publish.yml`
    - Environment: `marketplace`

@@ -187,7 +187,7 @@ test('built theme is deterministic and matches committed file', () => {
 });
 
 test('extension manifest matches the Marketplace requirements', () => {
-  assert.equal(packageJson.publisher, 'Mr-Jamilo');
+  assert.equal(packageJson.publisher, 'MrJamilo');
   assert.equal(packageJson.name, 'noir-vscode');
   assert.equal(packageJson.displayName, 'noir.vscode');
   assert.equal(packageJson.version, '1.0.0');
