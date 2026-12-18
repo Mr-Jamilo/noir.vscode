@@ -1,0 +1,59 @@
+{
+  "name": "noir-vscode",
+  "displayName": "noir.vscode",
+  "description": "A dark, AMOLED-black port of the noir.nvim colourscheme for Visual Studio Code, with neon cyan, pink, violet and yellow accents.",
+  "version": "1.0.0",
+  "publisher": "Mr-Jamilo",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "black",
+    "amoled",
+    "noir",
+    "noir.nvim",
+    "neon",
+    "flouromachine",
+    "base46"
+  ],
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mr-Jamilo/noir.vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mr-Jamilo/noir.vscode/issues"
+  },
+  "homepage": "https://github.com/Mr-Jamilo/noir.vscode#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Noir",
+        "uiTheme": "vs-dark",
+        "path": "./themes/noir-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test test/theme.test.mjs",
+    "check": "node src/build.mjs --check && node --test test/theme.test.mjs",
+    "package": "npm run check && vsce package",
+    "publish:oidc": "vsce publish --oidc",
+    "vscode:prepublish": "npm run build"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
+  }
+}

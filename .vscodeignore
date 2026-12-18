@@ -1,0 +1,9 @@
+.github/**
+.vscode/**
+src/**
+test/**
+samples/**
+assets/icon.svg
+.gitignore
+.git/**
+*.vsix

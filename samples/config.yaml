@@ -1,0 +1,24 @@
+# Noir theme configuration showcase
+name: noir
+version: 1.0.0
+enabled: true
+opacity: 0.85
+accent: &accent "#61e2ff"
+palette:
+  black: "#000000"
+  blue: "#61e2ff"
+  pink: "#fc199a"
+  green: "#72f1b8"
+  yellow: "#ffcc00"
+terminal: ["#322f47", "#61e2ff", "#b77bf9", "#fc199a"]
+overrides: *accent
+targets:
+  - name: visual-studio-code
+    style: amoled
+    features: { semantic: true, terminal: 16 }
+  - name: terminal
+    style: neon
+    features: { semantic: false, terminal: 256 }
+notes: >
+  A folded block scalar with a colon: it stays violet,
+  just like the strings above.

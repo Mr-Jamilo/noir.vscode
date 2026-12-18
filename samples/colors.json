@@ -1,0 +1,19 @@
+{
+  "name": "noir",
+  "displayName": "Noir",
+  "version": "1.0.0",
+  "enabled": true,
+  "opacity": 0.85,
+  "colors": {
+    "black": "#000000",
+    "blue": "#61e2ff",
+    "babyPink": "#fc199a",
+    "red": "#fe4450",
+    "green": "#72f1b8",
+    "yellow": "#ffcc00",
+    "purple": "#af6df9",
+    "orange": "#ff8b39"
+  },
+  "terminal": ["#322f47", "#61e2ff", "#b77bf9", "#fc199a"],
+  "highlights": null
+}

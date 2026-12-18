@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="noir">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Noir — HTML showcase</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="theme-noir">
+    <!-- HTML comments share the muted grey comment colour -->
+    <main id="app" class="card" data-mode="amoled">
+      <h1>Noir <span class="accent">for Visual Studio Code</span></h1>
+      <p>A dark port of <strong>noir.nvim</strong> &mdash; cyan on true black.</p>
+      <button type="button" aria-label="Apply theme" onclick="apply()">Apply</button>
+    </main>
+    <script>
+      function apply() {
+        const root = document.documentElement;
+        root.dataset.theme = 'noir';
+        console.log(`theme=${root.dataset.theme}`);
+      }
+    </script>
+  </body>
+</html>

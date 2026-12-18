@@ -1,0 +1,22 @@
+# Noir TOML showcase
+title = "noir.vscode"
+
+[theme]
+name = "Noir"
+mode = "dark"
+enabled = true
+opacity = 0.85
+
+[palette]
+black = "#000000"
+blue = "#61e2ff"
+pink = "#fc199a"
+green = "#72f1b8"
+
+[[samples]]
+language = "TypeScript"
+path = "theme-showcase.ts"
+
+[[samples]]
+language = "Rust"
+path = "main.rs"

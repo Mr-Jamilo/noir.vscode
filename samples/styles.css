@@ -1,0 +1,44 @@
+/* Noir stylesheet showcase */
+:root {
+  --noir-black: #000000;
+  --noir-blue: #61e2ff;
+  --noir-pink: #fc199a;
+  --noir-green: #72f1b8;
+  --noir-yellow: #ffcc00;
+  --noir-violet: #b77bf9;
+  --noir-orange: #ff8b39;
+  --radius: 8px;
+}
+
+body.theme-noir {
+  margin: 0;
+  padding: 24px 32px;
+  background-color: var(--noir-black);
+  color: var(--noir-blue);
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.card:hover::before {
+  content: "Noir";
+  position: absolute;
+  inset: 8px 12px;
+  border: 1px solid rgba(97, 226, 255, 0.45);
+  box-shadow: 0 0 18px rgba(252, 25, 154, 0.35);
+  border-radius: var(--radius);
+  opacity: 0.9;
+  transform: translateY(-2px);
+  transition: opacity 160ms ease-out, transform 160ms ease-out;
+}
+
+@keyframes pulse {
+  0% { filter: brightness(1); }
+  50% { filter: brightness(1.35); }
+  100% { filter: brightness(1); }
+}
+
+.card > h2 + p::first-letter {
+  color: var(--noir-yellow);
+  font-weight: 700;
+}
